@@ -1,5 +1,9 @@
-runtime: php83
+runtime: php83 # ajusta según la versión PHP disponible en tu proyecto
+service: default
 
 handlers:
-  - url: /.*
-    script: auto
+  - url: /
+    script: index.php
+
+  - url: /(.+\.php)$
+    script: \1
